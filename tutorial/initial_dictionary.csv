@@ -1,0 +1,15 @@
+Term,Description,Source
+Official Travel,"Travel for official business purposes, such as attending meetings, conferences, workshops, etc. Also, can be relocation due to a change of work assignment.",SME
+Traveler,A government employee who travels on official business,SME
+Authorizing Official,A government employee who reviews and approves travel for other government employees,SME
+Temporary Duty Location (TDY),A location away from employee?s permanent place of work where the employee travels to perform temporary duty,SME
+Travel Authorization,Electronic document that establishes the parameters of official travel and is approved prior to the travel,SME
+Travel Voucher,Electronic document that is created by the traveler and submitted for approval after the travel. It lists all the expenses for the travel that the traveler requests to be reimbursed for,SME
+Leaving From Location,"Place where travel starts, usually the home office or residence of the traveler",SME
+Returning To Location,"Place where travel ends, usually home office or residence of the traveler",SME
+Travel Start Date,The date travel begins,SME
+Travel End Date,The date travel ends,SME
+Voucher Submission Date,The date voucher was submitted,
+Reservation,"A reservation made for one of the travel segments, such as rental car, lodging, flight.  The travel order lists all reservations.",SME
+Mode of transportation,"One of the authorized modes of transportation used during travel, includes air, rail, public transit, taxi, rental car, etc.",SME
+Travel expense,"Expense associated with one of the travel segments, such as travel from residence to the airport, travel from the airport to the TDY location, payment for hotel, checked in luggage, etc.  There are many expense categories that can be used by travelers.  Each expense has a type and a date when it was incurred",SME
