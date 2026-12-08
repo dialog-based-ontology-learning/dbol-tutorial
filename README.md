@@ -17,7 +17,7 @@ While DBOL can be used by anyone who wants to build or edit ontologies, our effo
 
 This repository contains a tutorial with step-by-step examples of building an ontology using DBOL.  To use the tutorial you will need
 1) Access to DBOL - please contact DBOL team for access instructions
-2) Protege software for ontology editing ( can download from here: https://protege.stanford.edu/ )
+2) Protege software for ontology editing ( can download from here: https://protege.stanford.edu/ ).  You will only use it to verify the ontologies created in DBOL
 
 Download the contents of tutorial folder to your computer and follow the steps in DomainModelingTutorial.pdf 
 
