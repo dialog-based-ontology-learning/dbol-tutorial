@@ -1,6 +1,6 @@
 # Introduction to DBOL
 
-DBOL, the Dialog Based Ontology Learner, is designed to help you build and edit BFO and CCO compliant ontologies (refernces below). If you already know about building ontologies, that's great, but DBOL doesn't assume any expertise. It aims to guide you through building the parts of an ontology you need so you can get on to using the ontology in your work.
+DBOL, the Dialog Based Ontology Learner, is designed to help you build and edit BFO and CCO compliant ontologies (references below). If you already know about building ontologies, that's great, but DBOL doesn't assume any expertise. It aims to guide you through building the parts of an ontology you need so you can get on to using the ontology in your work.
 
 To create an ontology, you must add terms and describe them. DBOL helps you do this through a guided conversation and an intuitive user interface. DBOL will ask you for a term and definition. It will then ask questions about the term you are adding so that it is added in the right place in the hierarchy of your ontology. In ontology terms, this is known as classifying. It also helps you relate your term to other terms in the ontology. If you need to edit the ontology later, you can use DBOL's editing capabilities. 
 
